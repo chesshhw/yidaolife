@@ -10,7 +10,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // No build-time dates: omit lastmod when a page has no verified content timestamp.
   const operationsUpdatedAt = new Date("2026-10-22");
   const cityPagesUpdatedAt = new Date("2026-10-28");
-  const scheduleUpdatedAt = new Date("2026-11-19");
+  const scheduleUpdatedAt = new Date("2026-11-22");
+  const priorCityUpdateAt = new Date("2026-11-19");
   const enterpriseUpdatedAt = new Date("2026-10-29");
   const staticPages: MetadataRoute.Sitemap = [
     { url: SITE_URL, changeFrequency: "weekly", priority: 1 },
@@ -31,7 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
   const cityPages: MetadataRoute.Sitemap = getAllCitySlugs().map((slug) => ({
     url: `${SITE_URL}/city/${slug}`,
-    lastModified: ["changshu", "jinhua", "xian"].includes(slug) ? scheduleUpdatedAt : cityPagesUpdatedAt,
+    lastModified: slug === "shanghai" ? scheduleUpdatedAt : ["changshu", "jinhua", "xian"].includes(slug) ? priorCityUpdateAt : cityPagesUpdatedAt,
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));

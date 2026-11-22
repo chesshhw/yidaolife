@@ -3,7 +3,7 @@
   "start": "2026-10-22",
   "end": "2027-01-19",
   "timezone": "Asia/Shanghai",
-  "source": "负责人2026-10-22执行书及天津日期更正；2026-10-28提供两份最新课表与地点表并确认西安地址、三城市继续开展培训；2026-11-19负责人提供最新课表，常熟改为12月12日；同日稍后负责人补充金华12月26日与横店义工服务发展中心；同日负责人再次更新西安为雁塔区天谷七路西安国家数字出版基地",
+  "source": "负责人2026-10-22执行书及天津日期更正；2026-10-28提供两份最新课表与地点表并确认西安地址、三城市继续开展培训；2026-11-19负责人提供最新课表，常熟改为12月12日；同日稍后负责人补充金华12月26日与横店义工服务发展中心；同日负责人再次更新西安为雁塔区天谷七路西安国家数字出版基地；2026-11-22负责人指定桌面最新课表，上海保留12月12日、12月27日，常熟与金华维持11月19日确认日期",
   "scheduleSource": "trainingDates.json",
   "locationSource": "trainingLocations.json（同步到src/data/cities.raw.ts）；对账见docs/operations/sources/20261028/reconciliation.json；金华按2026-11-19单城更新，见docs/operations/sources/20261119-jinhua/reconciliation.json；西安最新覆盖见docs/operations/sources/20261119-xian/reconciliation.json",
   "confirmedChanges": [
@@ -87,6 +87,22 @@
       "confirmedAt": "2026-11-19",
       "confirmedBy": "负责人本会话提供最新trainingLocations.json并要求更新西安培训地点",
       "evidence": "docs/operations/sources/20261119-xian/reconciliation.json"
+    },
+    {
+      "city": "上海市",
+      "field": "current/upcoming course dates",
+      "old": [
+        "2026-11-22",
+        "2026-12-12",
+        "2026-12-27"
+      ],
+      "value": [
+        "2026-12-12",
+        "2026-12-27"
+      ],
+      "confirmedAt": "2026-11-22",
+      "confirmedBy": "负责人本会话指定桌面trainingDates.json：按这个",
+      "evidence": "docs/operations/sources/20261122/reconciliation.json"
     }
   ],
   "businessUnknowns": [
