@@ -522,29 +522,37 @@
     "url": "https://www.yidaolife.com/blog/before-buying-aed",
     "title": "买AED之前必须了解的9个关键问题｜企业AED采购与急救培训建议",
     "publishedAt": "2026-04-03",
-    "updatedAt": null,
+    "updatedAt": "2026-11-30",
     "author": "黄老师",
     "owner": "网站负责人（业务事实确认）/ Codex（维护）",
     "business": "AED",
-    "readerIntent": "准备采购咨询与配置需求",
-    "recommendedPrimaryCta": "/contact",
-    "sources": [],
-    "internalLinks": [
-      "/programs",
-      "/enterprise-training",
-      "/blog/why-aed-still-need-training",
-      "/contact"
+    "readerIntent": "核对AED采购场景、型号、耗材日期与到货交接",
+    "recommendedPrimaryCta": "/contact#inquiry",
+    "sources": [
+      "https://www.nhc.gov.cn/yzygj/c100068/202112/2d793a4c48424f86a5255f54d1518597.shtml",
+      "https://www.documents.philips.com/assets/20211021/61a991a5310b46399feeadc800e9d0d3.pdf",
+      "https://www.heart.org/en/news/2026/09/08/what-is-an-aed-how-to-use-one-during-a-cardiac-arrest"
     ],
-    "sourcesVerifiedAt": null,
-    "inventoryCheckedAt": "2026-10-22",
-    "nextCheck": "2026-10-26",
-    "sourceReviewStatus": "待逐篇核验；发布日期不等于核验日期",
+    "internalLinks": [
+      "/blog/aed-price-difference",
+      "/blog/why-aed-still-need-training",
+      "/blog/why-companies-need-first-aid-training",
+      "/blog/why-first-aid-hands-on-practice-matters",
+      "/contact#inquiry",
+      "/enterprise-training#enterprise-contact",
+      "/cities"
+    ],
+    "sourcesVerifiedAt": "2026-11-30",
+    "inventoryCheckedAt": "2026-11-30",
+    "nextCheck": "2026-12-30",
+    "sourceReviewStatus": "负责人2026-11-30明确要求与重庆日期一起发布本篇已审阅更新稿。国家卫健委原链接自动访问412，已通过官方索引和地方卫健委转载交叉核对；Philips及AHA官方资料已核验。",
     "published": {
       "repository": true,
-      "liveVerifiedAt": null
+      "liveVerifiedAt": null,
+      "revisionStatus": "approved_pending_live_verification"
     },
     "submitted": {
-      "status": "unknown",
+      "status": "not_submitted",
       "evidence": null
     },
     "indexed": {
