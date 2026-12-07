@@ -274,28 +274,36 @@
     "url": "https://www.yidaolife.com/blog/community-aed-needs-cpr-hands-on-training",
     "title": "社区配置 AED 后，为什么还要让员工完成 CPR 实操",
     "publishedAt": "2026-09-26",
-    "updatedAt": "2026-09-26",
+    "updatedAt": "2026-12-07",
     "author": "黄老师",
     "owner": "网站负责人（业务事实确认）/ Codex（维护）",
     "business": "企业",
-    "readerIntent": "社区配置AED后组织实操",
-    "recommendedPrimaryCta": "/enterprise-training",
+    "readerIntent": "核对社区与公寓AED取用路线、物业交班及实操安排",
+    "recommendedPrimaryCta": "/enterprise-training#enterprise-contact",
     "sources": [
-      "https://www.xinhuanet.com/house/20260916/114e44c0552742639ae8f5ceab38c396/c.html",
-      "https://dangwei.moa.gov.cn/qzhd/202609/t20260920_6487908.htm",
-      "https://app.xinhuanet.com/news/article.html?articleId=202609236b577a2ec8bb479c88d28fb2d604be96"
+      "https://www.teda.gov.cn/contents/21/116616.html",
+      "https://www.nhc.gov.cn/yzygj/c100068/202112/2d793a4c48424f86a5255f54d1518597.shtml",
+      "https://www.heart.org/en/news/2026/09/08/what-is-an-aed-how-to-use-one-during-a-cardiac-arrest"
     ],
-    "internalLinks": [],
-    "sourcesVerifiedAt": null,
-    "inventoryCheckedAt": "2026-10-22",
-    "nextCheck": "2026-10-26",
-    "sourceReviewStatus": "待逐篇核验；发布日期不等于核验日期",
+    "internalLinks": [
+      "/blog/before-buying-aed",
+      "/blog/why-first-aid-hands-on-practice-matters",
+      "/cities",
+      "/blog/why-aed-still-need-training",
+      "/enterprise-training#enterprise-contact",
+      "/contact#inquiry"
+    ],
+    "sourcesVerifiedAt": "2026-12-07",
+    "inventoryCheckedAt": "2026-12-07",
+    "nextCheck": "2027-01-07",
+    "sourceReviewStatus": "负责人2026-12-07审阅草稿后明确批准发布；来源与发布日期已核验。保留已审阅正文，未新增临床操作步骤或资质承诺；保留预览中已展示的政府转载备用来源。",
     "published": {
       "repository": true,
-      "liveVerifiedAt": null
+      "liveVerifiedAt": null,
+      "revisionStatus": "approved_pending_live_verification"
     },
     "submitted": {
-      "status": "unknown",
+      "status": "not_submitted",
       "evidence": null
     },
     "indexed": {
