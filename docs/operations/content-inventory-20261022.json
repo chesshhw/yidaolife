@@ -242,27 +242,33 @@
     "url": "https://www.yidaolife.com/blog/first-aid-training-for-new-employment-groups",
     "title": "外卖员、网约车司机为什么更需要实用的急救培训",
     "publishedAt": "2026-09-28",
-    "updatedAt": "2026-09-28",
+    "updatedAt": "2026-12-10",
     "author": "黄老师",
     "owner": "网站负责人（业务事实确认）/ Codex（维护）",
     "business": "企业",
-    "readerIntent": "为流动职业人群组织培训",
-    "recommendedPrimaryCta": "/enterprise-training",
+    "readerIntent": "核对骑手、司机等流动岗位的分批参训、临时离场与补训记录",
+    "recommendedPrimaryCta": "/enterprise-training#enterprise-contact",
     "sources": [
-      "https://www.redcross.org.cn/autoweb/hlwmh/third/hlwmh_hlwmhyjjh_299016.html?firstcode=hlwmhywgz",
-      "https://redcross.org.cn/autoweb/hlwmh/third/hlwmh_hlwmhyjjh_299018.html?firstcode=hlwmhywgz"
+      "https://www.redcross.org.cn/autoweb/hlwmh/third/hlwmh_hlwmhdfgzdt_299017.html",
+      "https://jt.zs.gov.cn/xxml/wzxx/gab/gzdt/content/post_2639021.html"
     ],
-    "internalLinks": [],
-    "sourcesVerifiedAt": null,
-    "inventoryCheckedAt": "2026-10-22",
-    "nextCheck": "2026-10-26",
-    "sourceReviewStatus": "待逐篇核验；发布日期不等于核验日期",
+    "internalLinks": [
+      "/blog/why-first-aid-hands-on-practice-matters",
+      "/enterprise-training#enterprise-contact",
+      "/cities",
+      "/contact#inquiry"
+    ],
+    "sourcesVerifiedAt": "2026-12-10",
+    "inventoryCheckedAt": "2026-12-10",
+    "nextCheck": "2027-01-10",
+    "sourceReviewStatus": "负责人2026-12-10审阅草稿后明确批准发布；来源与发布日期已核验。保留已审阅正文，未新增临床操作步骤或资质承诺。",
     "published": {
       "repository": true,
-      "liveVerifiedAt": null
+      "liveVerifiedAt": null,
+      "revisionStatus": "approved_pending_live_verification"
     },
     "submitted": {
-      "status": "unknown",
+      "status": "not_submitted",
       "evidence": null
     },
     "indexed": {
