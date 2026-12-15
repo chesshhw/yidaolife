@@ -1,5 +1,43 @@
 [
   {
+    "url": "https://www.yidaolife.com/blog/school-first-aid-training-staff-students-drills",
+    "title": "学校急救培训怎么安排？教职工、学生与校园演练的分层方案",
+    "publishedAt": "2026-12-15",
+    "updatedAt": null,
+    "author": "黄老师",
+    "owner": "网站负责人（业务事实确认）/ Codex（维护）",
+    "business": "企业",
+    "readerIntent": "为学校教职工和不同学段学生安排培训，梳理校园演练与复盘需求",
+    "recommendedPrimaryCta": "/enterprise-training#enterprise-contact",
+    "sources": [
+      "https://www.moe.gov.cn/srcsite/A06/s3321/202603/t20260323_1431825.html",
+      "https://cpr.heart.org/en/-/media/CPR-Files/Training-Programs/2025-CERP/CERP-Planning-Checklist042025.pdf"
+    ],
+    "internalLinks": [
+      "/blog/why-first-aid-hands-on-practice-matters",
+      "/blog/experienced-aha-instructor-teaching-quality",
+      "/enterprise-training#enterprise-contact",
+      "/cities",
+      "/contact#inquiry"
+    ],
+    "sourcesVerifiedAt": "2026-12-14",
+    "inventoryCheckedAt": "2026-12-15",
+    "nextCheck": "2027-01-15",
+    "sourceReviewStatus": "负责人于2026年12月15日批准发布。按审阅稿保留学校培训组织建议，不涉及医疗技术处置教学，未另行核验导师资质。",
+    "published": {
+      "repository": true,
+      "liveVerifiedAt": null
+    },
+    "submitted": {
+      "status": "not_submitted",
+      "evidence": null
+    },
+    "indexed": {
+      "status": "unknown",
+      "evidence": null
+    }
+  },
+  {
     "url": "https://www.yidaolife.com/blog/experienced-aha-instructor-teaching-quality",
     "title": "有经验的AHA导师，应该是什么样？",
     "publishedAt": "2026-11-17",
