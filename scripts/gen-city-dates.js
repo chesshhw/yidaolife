@@ -30,7 +30,7 @@ for (const { city, date } of rows) {
   }
   dates[key] = values.join(", ");
 }
-const header = "/**\n * 城市课表：2026-11-22确认课表、2026-11-30重庆补充及原有历史日期。\n * 天津2026年10月18日由负责人于2026-10-22确认；仅保留于历史。\n * 源表见docs/operations/sources/20261122；重庆补充见20261130-chongqing；金华见20261119-jinhua。\n * 由scripts/gen-city-dates.js生成；不推算日期。\n */\nexport const CITY_SCHEDULE_DATES: Record<string, string> = ";
+const header = "/**\n * 城市课表：2026-12-16负责人提供的课表及原有历史日期。\n * 天津2026年10月18日由负责人于2026-10-22确认；仅保留于历史。\n * 来源及核对记录见docs/operations/sources/20261216。\n * 由scripts/gen-city-dates.js生成；不推算日期。\n */\nexport const CITY_SCHEDULE_DATES: Record<string, string> = ";
 const sorted = Object.fromEntries(Object.entries(dates).sort(([a], [b]) => a.localeCompare(b, "zh-CN")));
 fs.writeFileSync(path.join(__dirname, "../src/data/city-dates.ts"), header + JSON.stringify(sorted, null, 2) + ";\n", "utf8");
 console.log("Wrote", Object.keys(dates).length, "city schedules");

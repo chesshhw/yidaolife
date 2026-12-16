@@ -70,7 +70,7 @@ export default function CityPage({ city, slug }: { city: City; slug: string }) {
         </div>
         <div className={styles.locationPanel}><div className={styles.panelHeading}><h3>{short}急救培训地点</h3><span>出行前核对</span></div>
           {showAddresses ? <ul className={styles.addresses}>{displayLocations.filter(address => !/待定|待确认|另行通知/.test(address)).map((address, index) => <li key={address}><span className={styles.locationNumber}>{String(index + 1).padStart(2, "0")}</span><address>{address}</address></li>)}</ul> : <div className={styles.pending}><strong>具体场地待确认</strong><p>课程咨询正常开放，确认场次时会一并核对详细地址。</p></div>}
-          <p className={styles.note}>{awaitingDetails ? "本城仍开展培训，最新地点与课表待补充。" : "时间与地点依据2026年10月28日提供的资料更新，具体场次安排请再次核对。"}</p>
+          <p className={styles.note}>{awaitingDetails ? "本城仍开展培训，最新地点与课表待补充。" : "报名时请确认所选场次的具体上课地址。"}</p>
           <div className={styles.actions}><Link href={personalHref} className={styles.primary}>咨询{short}课程 <span aria-hidden>↗</span></Link><EnrollModal cityName={short} buttonText="小程序报名" /></div>
           <a href="tel:13512456138" className={styles.phone}>黄老师 · 135 1245 6138</a>
         </div>

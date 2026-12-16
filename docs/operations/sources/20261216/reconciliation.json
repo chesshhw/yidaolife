@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-16",
+  "authority": "负责人于2026年12月16日提供桌面 trainingDates.json，要求更新官网培训日期。",
+  "sourceFile": "trainingDates.json",
+  "sourceSha256": "8c1d33e655cc3265409efcdc4fa8689f2aadc806c3c32f57814dfba83afcc58a",
+  "priorCommit": "39b1bf9739b32eb0a373695a38383e14323df46a",
+  "providedRows": 166,
+  "effectiveRows": 166,
+  "changedCities": [
+    {
+      "city": "北京市",
+      "slug": "beijing"
+    },
+    {
+      "city": "西安市",
+      "slug": "xian"
+    },
+    {
+      "city": "广州市",
+      "slug": "guangzhou"
+    },
+    {
+      "city": "杭州市",
+      "slug": "hangzhou"
+    },
+    {
+      "city": "成都市",
+      "slug": "chengdu"
+    },
+    {
+      "city": "武汉市",
+      "slug": "wuhan"
+    },
+    {
+      "city": "哈尔滨市",
+      "slug": "haerbin"
+    },
+    {
+      "city": "长沙市",
+      "slug": "changsha"
+    },
+    {
+      "city": "济南市",
+      "slug": "jinan"
+    },
+    {
+      "city": "南京市",
+      "slug": "nanjing"
+    },
+    {
+      "city": "苏州市",
+      "slug": "suzhou"
+    },
+    {
+      "city": "沈阳市",
+      "slug": "shenyang"
+    },
+    {
+      "city": "包头市",
+      "slug": "baotou"
+    },
+    {
+      "city": "大连市",
+      "slug": "dalian"
+    },
+    {
+      "city": "青岛市",
+      "slug": "qingdao"
+    },
+    {
+      "city": "呼和浩特市",
+      "slug": "huhehaote"
+    },
+    {
+      "city": "邢台市",
+      "slug": "xingtai"
+    },
+    {
+      "city": "长春市",
+      "slug": "changchun"
+    },
+    {
+      "city": "德州市",
+      "slug": "dezhou"
+    },
+    {
+      "city": "东营市",
+      "slug": "dongying"
+    },
+    {
+      "city": "滨州市",
+      "slug": "binzhou"
+    },
+    {
+      "city": "聊城市",
+      "slug": "liaocheng"
+    },
+    {
+      "city": "烟台市",
+      "slug": "yantai"
+    },
+    {
+      "city": "石家庄市",
+      "slug": "shijiazhuang"
+    },
+    {
+      "city": "张家口市",
+      "slug": "zhangjiakou"
+    },
+    {
+      "city": "威海市",
+      "slug": "weihai"
+    },
+    {
+      "city": "兰州市",
+      "slug": "lanzhou"
+    },
+    {
+      "city": "秦皇岛市",
+      "slug": "qinhuangdao"
+    },
+    {
+      "city": "赤峰市",
+      "slug": "chifeng"
+    },
+    {
+      "city": "廊坊市",
+      "slug": "langfang"
+    },
+    {
+      "city": "西宁市",
+      "slug": "xining"
+    },
+    {
+      "city": "克拉玛依市",
+      "slug": "kelamayi"
+    },
+    {
+      "city": "乌鲁木齐市",
+      "slug": "wulumuqi"
+    },
+    {
+      "city": "银川市",
+      "slug": "yinchuan"
+    },
+    {
+      "city": "无锡市",
+      "slug": "wuxi"
+    },
+    {
+      "city": "太原市",
+      "slug": "taiyuan"
+    },
+    {
+      "city": "许昌市",
+      "slug": "xuchang"
+    },
+    {
+      "city": "大同市",
+      "slug": "datong"
+    },
+    {
+      "city": "合肥市",
+      "slug": "hefei"
+    },
+    {
+      "city": "重庆市",
+      "slug": "chongqing"
+    },
+    {
+      "city": "宁波市",
+      "slug": "ningbo"
+    },
+    {
+      "city": "连云港市",
+      "slug": "lianyungang"
+    },
+    {
+      "city": "盐城市",
+      "slug": "yancheng"
+    },
+    {
+      "city": "泰州市",
+      "slug": "taizhou"
+    },
+    {
+      "city": "宁德市",
+      "slug": "ningde"
+    },
+    {
+      "city": "福州市",
+      "slug": "fuzhou"
+    },
+    {
+      "city": "贵阳市",
+      "slug": "guiyang"
+    },
+    {
+      "city": "洛阳市",
+      "slug": "luoyang"
+    },
+    {
+      "city": "南宁市",
+      "slug": "nanning"
+    },
+    {
+      "city": "珠海市",
+      "slug": "zhuhai"
+    },
+    {
+      "city": "郑州市",
+      "slug": "zhengzhou"
+    },
+    {
+      "city": "长治市",
+      "slug": "changzhi"
+    },
+    {
+      "city": "大理白族自治州",
+      "slug": "dali"
+    },
+    {
+      "city": "昆明市",
+      "slug": "kunming"
+    },
+    {
+      "city": "桂林市",
+      "slug": "guilin"
+    },
+    {
+      "city": "三亚市",
+      "slug": "sanya"
+    },
+    {
+      "city": "汕头市",
+      "slug": "shantou"
+    },
+    {
+      "city": "中山市",
+      "slug": "zhongshan"
+    },
+    {
+      "city": "河源市",
+      "slug": "heyuan"
+    },
+    {
+      "city": "忻州市",
+      "slug": "xinzhou"
+    },
+    {
+      "city": "锦州市",
+      "slug": "jinzhou"
+    },
+    {
+      "city": "日照市",
+      "slug": "rizhao"
+    },
+    {
+      "city": "南昌市",
+      "slug": "nanchang"
+    },
+    {
+      "city": "眉山市",
+      "slug": "meishan"
+    },
+    {
+      "city": "铜仁市",
+      "slug": "tongren"
+    },
+    {
+      "city": "张掖市",
+      "slug": "zhangye"
+    },
+    {
+      "city": "舟山市",
+      "slug": "zhoushan"
+    },
+    {
+      "city": "海口市",
+      "slug": "haikou"
+    },
+    {
+      "city": "常州市",
+      "slug": "changzhou"
+    },
+    {
+      "city": "六安市",
+      "slug": "liuan"
+    },
+    {
+      "city": "呼伦贝尔市",
+      "slug": "hulunbeier"
+    },
+    {
+      "city": "涿州市",
+      "slug": "zhuozhou"
+    },
+    {
+      "city": "保定市",
+      "slug": "baoding"
+    }
+  ],
+  "addedUpcomingPerCity": [
+    "2027-01-23",
+    "2027-02-27",
+    "2027-03-27",
+    "2027-04-24",
+    "2027-05-29"
+  ],
+  "addedDateCount": 365,
+  "removedUpcoming": [],
+  "previousUpcoming": 77,
+  "retainedHistory": 170,
+  "normalizations": [
+    {
+      "city": "金华市",
+      "provided": "金华市，12月26日",
+      "effective": "2026年12月26日",
+      "evidence": "docs/operations/sources/20261119-jinhua/reconciliation.json"
+    }
+  ],
+  "scope": "按城市名核对。保留原有历史和12月日期，未变更预约条件、地址、费用或报名状态。历史排期不表示实际举办。"
+}
