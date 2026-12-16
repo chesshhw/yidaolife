@@ -20,13 +20,13 @@ const decemberScheduleSlugs = new Set([
   "wulumuqi", "wuxi", "xian", "xingtai", "xining", "xinzhou", "xuchang",
   "yancheng", "yantai", "yinchuan", "zhangjiakou", "zhangye", "zhengzhou", "zhongshan",
   "zhoushan", "zhuhai", "zhuozhou",
+  "lijiang", "shanghai", "tianjin",
 ]);
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // No build-time dates: omit lastmod when a page has no verified content timestamp.
   const operationsUpdatedAt = new Date("2026-10-22");
   const cityPagesUpdatedAt = new Date("2026-10-28");
-  const scheduleUpdatedAt = new Date("2026-11-22");
   const priorCityUpdateAt = new Date("2026-11-19");
   const enterpriseUpdatedAt = new Date("2026-10-29");
   const staticPages: MetadataRoute.Sitemap = [
@@ -50,9 +50,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${SITE_URL}/city/${slug}`,
     lastModified: decemberScheduleSlugs.has(slug)
       ? decemberScheduleUpdate
-      : slug === "shanghai"
-        ? scheduleUpdatedAt
-        : ["changshu", "jinhua"].includes(slug) ? priorCityUpdateAt : cityPagesUpdatedAt,
+      : ["changshu", "jinhua"].includes(slug) ? priorCityUpdateAt : cityPagesUpdatedAt,
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));

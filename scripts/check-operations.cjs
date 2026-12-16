@@ -13,7 +13,7 @@ const arg = name => args[args.indexOf(name)+1];
 const base = args.includes('--base') ? arg('--base').replace(/\/$/,'') : null;
 const asOf = shanghaiDate();
 const report = {checkedAt:new Date().toISOString(),asOf,timezone:'Asia/Shanghai',base,
-  checks:[],issues:[],businessVerification:'Owner-provided 2026-12-16 schedule adds five 2027 dates to each of 73 cities. Existing December and historical dates retained. Jinhua shorthand matches the confirmed 2026-12-26 date. Locations unchanged. Puer, Ganzhou and Dujiangyan still await schedules and venues. Fees, seats, course versions and venue affiliation remain unverified. See docs/operations/sources/20261216/reconciliation.json and docs/operations/plan-20261022.json.',
+  checks:[],issues:[],businessVerification:'Owner-provided 2026-12-16 schedule adds five 2027 dates to each of 73 cities. Existing December and historical dates retained. Jinhua shorthand matches the confirmed 2026-12-26 date. A later owner update on the same day adds two January dates each for Shanghai and Tianjin, and a new Lijiang location with six dates (docs/operations/sources/20261216-lijiang/reconciliation.json). Existing venues unchanged. Puer, Ganzhou and Dujiangyan still await schedules and venues. Fees, seats, course versions and venue affiliation remain unverified. See docs/operations/sources/20261216/reconciliation.json and docs/operations/plan-20261022.json.',
   formDelivery:'Not tested: no real enquiry sent',publication:'Not inferred from local checks'};
 function check(name,passed,detail) { report.checks.push({name,passed,detail}); if(!passed) report.issues.push({name,detail}); }
 function datesIn(value,result=[]) {
@@ -51,7 +51,7 @@ async function main() {
     check('City schedules not cached as static HTML',!Object.keys(manifest.routes).some(p=>p==='/cities'||p.startsWith('/city/')));
   }
   if(base) {
-    const routes=['/','/cities','/city/beijing','/city/tianjin','/city/shanghai','/city/shenzhen','/enterprise-training','/contact','/en','/programs','/tianjin-wma-wilderness-first-aid-training','/robots.txt','/sitemap.xml'];
+    const routes=['/','/cities','/city/beijing','/city/tianjin','/city/shanghai','/city/lijiang','/city/shenzhen','/enterprise-training','/contact','/en','/programs','/tianjin-wma-wilderness-first-aid-training','/robots.txt','/sitemap.xml'];
     report.pages=[];
     for(const route of routes) {
       try {
