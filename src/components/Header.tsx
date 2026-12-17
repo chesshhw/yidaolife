@@ -9,6 +9,7 @@ const navItems = [
   { href: "/", label: "首页" },
   { href: "/programs", label: "课程体系" },
   { href: "/cities", label: "开课城市" },
+  { href: "/instructor", label: "导师培训" },
   { href: "/enterprise-training", label: "企业培训" },
   { href: "/blog", label: "急救知识" },
   { href: "/about", label: "关于我们" },
@@ -49,8 +50,8 @@ export default function Header() {
               <span className="mt-0.5 hidden text-[10px] tracking-[0.14em] text-[var(--muted)] sm:block">急救培训 · 让技能走进生活</span>
             </span>
           </Link>
-          <div className="hidden items-center gap-6 lg:flex">
-            <nav aria-label="主导航" className="flex items-center gap-5">
+          <div className="hidden items-center gap-4 lg:flex xl:gap-6">
+            <nav aria-label="主导航" className="flex items-center gap-3 whitespace-nowrap xl:gap-5">
               {navItems.map(({ href, label }) => (
                 <Link key={href} href={href} aria-current={isActive(href) ? "page" : undefined} className={`flex min-h-11 items-center border-b-2 pt-0.5 text-sm transition-colors ${isActive(href) ? "border-[var(--brand)] font-semibold text-[var(--brand)]" : "border-transparent text-[var(--muted)] hover:text-[var(--brand)]"}`}>
                   {label}

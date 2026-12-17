@@ -1,0 +1,44 @@
+.page {
+  --ink: #163a30;
+  --line: #d8e6de;
+  color: #30433d;
+  padding-bottom: 64px;
+  font-size: 18px;
+  line-height: 1.96;
+  overflow-wrap: anywhere;
+}
+.column { width: min(680px, 100% - 48px); margin-inline: auto; }
+.header { padding: 23px 0 32px; background: #f2f6f0; border-bottom: 1px solid var(--line); }
+.header nav { display: flex; gap: 13px; align-items: center; font-size: 14px; color: #52685e; }
+.series { margin-block: 34px 11px; display: flex; gap: 12px; align-items: center; font-size: 15px; font-weight: 650; color: var(--brand); letter-spacing: .14em; }
+.series::before { content: ""; width: 32px; height: 2px; background: #9a7b47; }
+.series span { color: #795e34; font-variant-numeric: tabular-nums; }
+.page h1, .page h2 { font-weight: 700; color: var(--ink); line-height: 1.43; text-wrap: balance; }
+.page h1 { font-size: clamp(27px, 4.6vw, 39px); letter-spacing: -.025em; }
+.page h1 span, .page h2 span { display: inline-block; max-width: 100%; }
+.author { margin-top: 16px; color: #53685d; font-size: 15px; }
+.author b { color: var(--ink); }
+.page p + p, .page h2 + p { margin-top: 15px; }
+.page .lead { margin-block: 36px 22px; color: var(--ink); font-weight: 550; font-size: 1.15em; line-height: 1.8; }
+.page h2 { margin-top: 39px; font-size: 1.32em; }
+.page figure { margin-block: 24px; }
+.page figure img { width: 100%; height: auto; border-radius: 10px; }
+.page figcaption { font-size: 14px; color: #53685d; margin-top: 8px; }
+.source { display: inline-block; color: var(--brand); font-size: 16px; padding-block: 9px; font-weight: 600; text-decoration: underline; text-underline-offset: 5px; }
+.closing { margin-block: 30px 38px; padding: 20px 26px; border-left: 3px solid #729584; background: #f3f6f1; color: var(--ink); }
+.closing .signature { margin-top: 6px; font-size: 16px; text-align: right; }
+.more { border-top: 1px solid var(--line); }
+.more h2 { margin-top: 24px; font-size: 18px; }
+.more a { min-height: 48px; display: flex; justify-content: space-between; padding-block: 10px; align-items: center; gap: 1em; color: var(--brand); border-bottom: 1px solid var(--line); font-size: 17px; font-weight: 550; }
+.action { display: inline-block; margin-top: 28px; border-radius: 8px; padding: 10px 20px; background: var(--brand); color: #fff; font-size: 16px; font-weight: 600; }
+.page a:hover { text-decoration: underline; text-underline-offset: .24em; }
+@media (max-width: 600px) {
+  .page { font-size: 17px; line-height: 1.87; padding-bottom: 32px; }
+  .column { width: calc(100% - 40px); }
+  .header { padding-block: 14px 23px; }
+  .series { margin-block: 22px 6px; }
+  .page .lead { margin-block: 24px 17px; font-size: 19px; }
+  .page h2 { margin-top: 30px; font-size: 21px; }
+  .closing { padding: 17px; }
+  .action { text-align: center; width: 100%; padding-inline: 8px; }
+}

@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { EnrollModal } from "@/components/EnrollModal";
 import type { City } from "@/data/cities";
+import { guides, route as instructorRoute } from "@/lib/instructors";
 import { getCityShortName, getDisplayLocations, hasSpecificLocations, parseScheduleDates } from "@/data/cities";
 import { shanghaiDate, scheduleDateIso } from "@/lib/schedule";
 import {
@@ -101,6 +102,14 @@ export default function CityPage({ city, slug }: { city: City; slug: string }) {
       <div className={styles.faq}>{faqItems.map(({ question, answer }) => <details key={question}><summary>{question}<span aria-hidden>+</span></summary><p>{answer}</p></details>)}</div>
     </section>
     <section className={`${styles.container} ${styles.closing}`}><div><p className={styles.eyebrow}>从了解一堂课开始</p><h2>准备好在{short}学习急救了吗？</h2><p>告诉我们你的城市、意向日期与学习目的，黄老师与你确认下一步。</p></div><Link href={personalHref} className={styles.primary}>咨询课程与报名 <span aria-hidden>↗</span></Link></section>
+    {guides.some(guide => guide.slug === slug) && (
+      <div className={styles.container}>
+        <div className="flex flex-col gap-1 border-b border-[var(--border)] py-6 text-[15px] md:flex-row md:items-center md:justify-between md:gap-6">
+          <p>想在{short}教急救？Heartsaver 导师班单独预约，日期和地点与学员班分开安排。</p>
+          <Link className="text-link shrink-0" href={instructorRoute(slug)}>{short} AHA 导师认证培训 →</Link>
+        </div>
+      </div>
+    )}
     <div className={`${styles.container} ${styles.about}`}><p>关于{BRAND_NAME}：{LEGAL_NAME}旗下急救培训品牌，开展 AHA Heartsaver 急救员课程、企业急救培训和团体培训服务。</p><Link href="/cities">查看其他培训城市 →</Link></div>
     <div className={styles.mobileBar} data-analytics-placement="content"><a href="tel:13512456138" className={styles.secondary}>电话咨询</a><Link href={personalHref} className={styles.primary}>咨询{short}课程 ↗</Link></div>
   </article>;

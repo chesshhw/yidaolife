@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllCitySlugs } from "@/data/cities";
+import { guides, route } from "@/lib/instructors";
+import notes from "@/data/instructor-notes.json";
 import { BLOG_POSTS } from "@/data/blog";
 import { ENGLISH_TRAINING } from "@/data/english-training";
 
@@ -35,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/blog`, lastModified: new Date(BLOG_POSTS.map(p => p.updatedAt ?? p.publishedAt).sort().at(-1)!), changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/cities`, lastModified: decemberScheduleUpdate, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE_URL}/enterprise-training`, lastModified: enterpriseUpdatedAt, changeFrequency: "weekly", priority: 0.9 },
-    { url: `${SITE_URL}/instructor`, lastModified: enterpriseUpdatedAt, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/instructor`, changeFrequency: "weekly", priority: 0.9 },
     {
       url: `${SITE_URL}/tianjin-wma-wilderness-first-aid-training`,
       lastModified: operationsUpdatedAt,
@@ -61,5 +63,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
   const englishPages: MetadataRoute.Sitemap = Object.keys(ENGLISH_TRAINING).map(slug => ({ url: `${SITE_URL}/en/${slug}`, lastModified: slug === "corporate-first-aid-training-china" ? enterpriseUpdatedAt : new Date("2026-10-01"), changeFrequency: "monthly", priority: 0.8 }));
-  return [...staticPages, ...cityPages, ...blogPages, ...englishPages];
+  const instructorPages: MetadataRoute.Sitemap = guides.map(({ slug }) => ({
+    url: SITE_URL + route(slug), changeFrequency: "monthly", priority: 0.75,
+  }));
+  const notesPages: MetadataRoute.Sitemap = notes.map(({ slug }) => ({
+    url: `${SITE_URL}/instructor/notes/${slug}`, changeFrequency: "monthly", priority: 0.7,
+  }));
+  return [...staticPages, ...cityPages, ...instructorPages, ...notesPages, ...blogPages, ...englishPages];
 }
