@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { WECHAT_ID } from "@/lib/contact";
 import { EnterpriseContactButtons } from "@/components/EnterpriseContactButtons";
 
 const SITE_URL = "https://www.yidaolife.com";
@@ -322,9 +323,9 @@ export default function EnterpriseFirstAidTrainingPage() {
               联系人：<span className="font-medium text-neutral-900">黄老师</span>
             </p>
             <p className="font-medium text-neutral-900">
-              电话/微信：<a href="tel:13512456138" className="underline hover:no-underline">13512456138</a>
+              联系电话　<a href="tel:13512456138" className="underline hover:no-underline">13512456138</a>
             </p>
-            <p className="mt-1 text-sm text-neutral-600">支持电话 / 微信咨询</p>
+            <p className="mt-1 select-text text-sm text-neutral-600">微信号　{WECHAT_ID}</p>
             <p className="mt-1 text-sm text-neutral-500">工作日 9:00–18:00</p>
             <div className="mt-4">
               <p className="text-sm font-medium text-neutral-900">添加微信咨询报名</p>
@@ -332,7 +333,7 @@ export default function EnterpriseFirstAidTrainingPage() {
                 src="/images/wechat.png"
                 alt="微信二维码"
                 width={240}
-                height={240}
+                height={328}
                 loading="lazy"
                 className="h-auto w-48 rounded-xl border border-neutral-200"
               />

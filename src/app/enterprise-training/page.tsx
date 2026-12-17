@@ -274,7 +274,7 @@ export default function EnterpriseTrainingPage() {
           <p className="mt-4 text-sm leading-7 text-[var(--muted)]">选择城市可带入团体培训需求；其他城市可先查看当地课程页。若由境外团队协调，可使用英文咨询页面。</p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link
-              href="/contact#contact-main"
+              href="/contact?training=enterprise#contact-main"
               className="button-secondary"
             >
               微信咨询

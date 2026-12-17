@@ -160,6 +160,7 @@ async function checkFloatingContact() {
     react, 'react/jsx-runtime': { jsx, jsxs: jsx, Fragment: 'Fragment' },
     'next/image': () => null, 'next/link': () => null, 'next/navigation': { usePathname: () => pathname },
     '@/lib/analytics': { trackAnalyticsEvent: (...args) => contactEvents.push(args) },
+    '@/lib/contact': load('src/lib/contact.ts'),
   }, {
     navigator: { clipboard: { writeText: async () => { if (copyFails) throw new Error('Clipboard denied'); } } },
     document: { getElementById: () => form, addEventListener: (name, callback) => focusListeners.set(name, callback), removeEventListener: name => focusListeners.delete(name) },
@@ -172,6 +173,11 @@ async function checkFloatingContact() {
     for (const child of [node.props?.children].flat()) { const match = find(child, predicate); if (match) return match; }
     return null;
   };
+  for (const path of ['/contact', '/thank-you']) {
+    pathname = path;
+    assert.equal(render(), null, 'Do not duplicate WeChat prompts on ' + path);
+  }
+  pathname = '/';
   const chinese = render();
   find(chinese, node => node.props?.['aria-label'] === '打开微信咨询').props.onClick();
   assert.equal(contactEvents.length, 1);

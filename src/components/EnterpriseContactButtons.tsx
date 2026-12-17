@@ -1,11 +1,13 @@
 "use client";
 
-const WECHAT_ID = "13512456138";
+import { WECHAT_ID } from "@/lib/contact";
+import { trackAnalyticsEvent } from "@/lib/analytics";
 
 export function EnterpriseContactButtons() {
   const handleCopy = async () => {
     try {
       await navigator.clipboard.writeText(WECHAT_ID);
+      trackAnalyticsEvent("wechat_copy", { placement: "content" });
       alert("微信号已复制到剪贴板");
     } catch {
       alert("请手动复制：" + WECHAT_ID);

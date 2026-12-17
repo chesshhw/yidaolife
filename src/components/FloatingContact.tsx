@@ -5,8 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { trackAnalyticsEvent } from "@/lib/analytics";
-
-const WECHAT_ID = "HHW20190225";
+import { WECHAT_ID } from "@/lib/contact";
 
 export default function FloatingContact() {
   const pathname = usePathname();
@@ -65,7 +64,8 @@ export default function FloatingContact() {
     } catch { setCopyStatus("请长按上方微信号复制"); }
   };
 
-  // These pages have inline phone, WeChat and email access next to the fees.
+  // Avoid duplicate contact prompts on the choice and confirmation pages.
+  if (pathname === "/contact" || pathname === "/thank-you") return null;
   if (pathname === "/instructor" || pathname.startsWith("/instructor/")) return null;
   if (pathname === "/en" || pathname.startsWith("/en/")) {
     if (pathname === "/en/thank-you" || formVisible || formFocused) return null;
